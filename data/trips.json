@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Beach Paradise",
+    "length": "7 nights",
+    "description": "Beach Paradise offers a relaxing stay at a tropical beach destination.",
+    "image": "images/reef1.jpg"
+  },
+  {
+    "name": "Mountain Adventure",
+    "length": "5 nights",
+    "description": "Mountain Adventure lets travelers explore scenic mountains and hiking trails.",
+    "image": "images/reef2.jpg"
+  },
+  {
+    "name": "City Escape",
+    "length": "3 nights",
+    "description": "City Escape gives visitors the excitement of a vibrant city experience.",
+    "image": "images/reef3.jpg"
+  }
+]
