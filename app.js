@@ -1,28 +1,38 @@
+require('./app_api/models/db');
+
 const express = require('express');
 const path = require('path');
-const fs = require('fs');
 const hbs = require('hbs');
-
-const routes = require('./app_server/routes/index');
+const mongoose = require('mongoose');
 
 const app = express();
+
+const viewRoutes = require('./app_server/routes/index');
+const Trip = mongoose.model('Trip');
 
 app.set('views', path.join(__dirname, 'app_server', 'views'));
 app.set('view engine', 'hbs');
 
-// Load shared header/footer fragments once
-app.locals.header = fs.readFileSync(
-  path.join(__dirname, 'app_server', 'views', 'partials', 'header.hbs'),
-  'utf8'
-);
+hbs.registerPartials(path.join(__dirname, 'app_server', 'views', 'partials'));
 
-app.locals.footer = fs.readFileSync(
-  path.join(__dirname, 'app_server', 'views', 'partials', 'footer.hbs'),
-  'utf8'
-);
-
+app.use(express.json());
+app.use(express.urlencoded({ extended: false }));
 app.use(express.static(path.join(__dirname, 'public')));
-app.use('/', routes);
+
+app.get('/api/test', (req, res) => {
+  res.json({ message: 'API is working' });
+});
+
+app.get('/api/trips', async (req, res) => {
+  try {
+    const trips = await Trip.find();
+    res.status(200).json(trips);
+  } catch (err) {
+    res.status(500).json(err);
+  }
+});
+
+app.use('/', viewRoutes);
 
 const port = 3000;
 
