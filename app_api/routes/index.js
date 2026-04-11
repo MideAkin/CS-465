@@ -1,11 +1,8 @@
 const express = require('express');
 const router = express.Router();
+const ctrlTrips = require('../controllers/trips');
 
-console.log('API routes file loaded');
-
-router.get('/trips', (req, res) => {
-  console.log('Trips route hit');
-  res.json({ message: 'Trips route is working' });
-});
+router.get('/trips', ctrlTrips.tripsList);
+router.get('/trips/:tripCode', ctrlTrips.tripsFindCode);
 
 module.exports = router;

@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 require('./app_api/models/db');
-const Trip = mongoose.model('Trip');
+const Trip = mongoose.model('trips');
 
 const tripsPath = path.join(__dirname, 'data', 'trips.json');
 
