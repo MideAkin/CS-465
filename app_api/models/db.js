@@ -16,4 +16,5 @@ mongoose.connection.on('disconnected', () => {
   console.log('Mongoose disconnected');
 });
 
-require('./travlr');
+require('./trips');
+require('./users');

@@ -1,0 +1,14 @@
+<h2>Trip Listing</h2>
+
+<button routerLink="/add-trip">Add Trip</button>
+<button routerLink="/login" (click)="logout()">Logout</button>
+
+<p *ngIf="formError">{{ formError }}</p>
+
+<ul>
+  <li *ngFor="let trip of trips">
+    <a [routerLink]="['/trip', trip.code]">
+      {{ trip.name }} - {{ trip.code }}
+    </a>
+  </li>
+</ul>
