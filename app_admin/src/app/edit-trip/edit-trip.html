@@ -1,0 +1,31 @@
+<h2>Edit Trip</h2>
+
+<form (ngSubmit)="onSubmit()">
+  <input type="text" name="code" placeholder="Code" [(ngModel)]="trip.code">
+  <br><br>
+
+  <input type="text" name="name" placeholder="Name" [(ngModel)]="trip.name">
+  <br><br>
+
+  <input type="text" name="length" placeholder="Length" [(ngModel)]="trip.length">
+  <br><br>
+
+  <input type="text" name="start" placeholder="Start Date" [(ngModel)]="trip.start">
+  <br><br>
+
+  <input type="text" name="resort" placeholder="Resort" [(ngModel)]="trip.resort">
+  <br><br>
+
+  <input type="text" name="perPerson" placeholder="Price" [(ngModel)]="trip.perPerson">
+  <br><br>
+
+  <input type="text" name="image" placeholder="Image filename" [(ngModel)]="trip.image">
+  <br><br>
+
+  <textarea name="description" placeholder="Description" [(ngModel)]="trip.description"></textarea>
+  <br><br>
+
+  <button type="submit">Update Trip</button>
+</form>
+
+<p *ngIf="formError">{{ formError }}</p>

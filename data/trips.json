@@ -1,0 +1,32 @@
+[
+  {
+    "code": "BP001",
+    "name": "Beach Paradise",
+    "length": "7 nights",
+    "start": "2026-06-15",
+    "resort": "Ocean Breeze Resort",
+    "perPerson": "$1200",
+    "image": "images/reef1.jpg",
+    "description": "Beach Paradise offers a relaxing stay at a tropical beach destination."
+  },
+  {
+    "code": "MA002",
+    "name": "Mountain Adventure",
+    "length": "5 nights",
+    "start": "2026-07-01",
+    "resort": "High Peak Lodge",
+    "perPerson": "$980",
+    "image": "images/mountain.jpg",
+    "description": "Mountain Adventure is perfect for travelers who enjoy hiking, nature, and scenic views."
+  },
+  {
+    "code": "CT003",
+    "name": "City Explorer",
+    "length": "3 nights",
+    "start": "2026-08-10",
+    "resort": "Downtown Grand Hotel",
+    "perPerson": "$850",
+    "image": "images/city.jpg",
+    "description": "City Explorer gives visitors a chance to experience exciting attractions, dining, and nightlife."
+  }
+]

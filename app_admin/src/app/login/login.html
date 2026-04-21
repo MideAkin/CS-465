@@ -1,0 +1,35 @@
+<div style="padding: 24px;">
+  <h2>Admin Login</h2>
+
+  <form (ngSubmit)="onSubmit()">
+    <div>
+      <label for="email">Email</label><br>
+      <input
+        id="email"
+        type="email"
+        name="email"
+        [(ngModel)]="credentials.email"
+        required
+      >
+    </div>
+
+    <br>
+
+    <div>
+      <label for="password">Password</label><br>
+      <input
+        id="password"
+        type="password"
+        name="password"
+        [(ngModel)]="credentials.password"
+        required
+      >
+    </div>
+
+    <br>
+
+    <button type="submit">Login</button>
+  </form>
+
+  <p *ngIf="formError">{{ formError }}</p>
+</div>
