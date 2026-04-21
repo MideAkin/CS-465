@@ -1,7 +1,7 @@
 Travlr Getaways – Full Stack Application
 
 ## Repository Link
-(Add your GitHub Pages or repo link here)
+(https://github.com/MideAkin/CS-465)
 
 ---
 
